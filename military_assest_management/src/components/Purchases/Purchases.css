@@ -1,0 +1,17 @@
+.purchases-container {
+  padding: 20px;
+}
+
+.purchases-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.purchases-table th, .purchases-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.purchases-table th {
+  background-color: #f2f2f2;
+}
